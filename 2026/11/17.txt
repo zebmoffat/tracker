@@ -1,2 +1,11 @@
 [1:13:16 PM] 2CM + 2PP - Cal:600, Fat:10g, Carbs:64g, Pro:66g, Fiber:0g, Na:680mg, K:1124mg
 [1:13:16 PM] Peanut Butter - Cal:180, Fat:15g, Carbs:7g, Pro:7g, Fiber:2g, Na:150mg, K:205mg
+[7:17:31 PM] Almond Butter - Cal:190, Fat:17g, Carbs:7g, Pro:7g, Fiber:3g, Na:0mg, K:192mg
+[7:17:31 PM] Protein Powder - Cal:130, Fat:2g, Carbs:4g, Pro:25g, Fiber:0g, Na:140mg, K:210mg
+[7:17:31 PM] Protein Powder - Cal:130, Fat:2g, Carbs:4g, Pro:25g, Fiber:0g, Na:140mg, K:210mg
+[7:17:31 PM] Shamrock CM - Cal:130, Fat:2g, Carbs:22g, Pro:8g, Fiber:0g, Na:170mg, K:380mg
+[7:17:31 PM] Shamrock CM - Cal:130, Fat:2g, Carbs:22g, Pro:8g, Fiber:0g, Na:170mg, K:380mg
+[7:17:50 PM] Flax Seed - Cal:100, Fat:7g, Carbs:5g, Pro:4g, Fiber:4g, Na:10mg, K:130mg
+[7:17:50 PM] Blueberries - Cal:80, Fat:0g, Carbs:19g, Pro:1g, Fiber:4g, Na:90mg, K:0mg
+[7:17:50 PM] Blueberries - Cal:80, Fat:0g, Carbs:19g, Pro:1g, Fiber:4g, Na:90mg, K:0mg
+[9:06:08 PM] Bagel - Cal:230, Fat:2g, Carbs:45g, Pro:9g, Fiber:2g, Na:350mg, K:80mg
